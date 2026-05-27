@@ -1,0 +1,166 @@
+﻿Ethical AI Use Case #2: Do Rich People Get Better Water?
+How Responsible AI can provide a Data driven answer on Water Inequality
+Karen Jensen 
+This content aligns with the Four Pillars of Ethical AI, Privacy by Design, Accessibility by Design, and Data Conservation as core values. We’ll discuss these pillars and their importance as we move through this article.
+Full disclosure of the use of all supporting tools, AI and otherwise, is at the end.
+About Me.
+I bring a career spanning government, industry, academia, and non-profit ecosystems, with current roles as a volunteer Senior AI Ethics Architect at Women in AI, an Adjunct Global Faculty member at the University of Arizona Global Campus, and an Executive Manager at a private holding company, The Find a Way Group, LLC.
+• Read about my work in the Women in AI: Call for Expert series (2025) — womeninai.co
+• Explore my LinkedIn profile: Innovation by Karen Jensen 
+Respecting your time.
+
+• The Full Read: You’re already here. Approximately 8 minutes.
+• The Short Version: Short on time? Read the condensed version on Substack. innovationkj.substack.com
+• The Visual: Watch the video walkthrough below.
+• Plain Text version: (Think Data Conservation). Low bars on your phone or spotty connection? Available on GitHub. Zero images, low bandwidth.
+
+Research published in Cyberpsychology (2025) confirmed what we already feel: visual wealth exposure on social media increases relative deprivation through upward social comparison.
+In other words, visual wealth exposure pressures us all to make conclusions based on inflammatory and inaccurate information — it’s what sells. The more we see wealth displayed, the more we assume wealth determines outcomes. That assumption shaped the question I brought to a Google search.
+
+I searched in a Chrome browser: Do rich people get better water?
+
+— Google Search AI Overview, Chrome browser, zero-shot query (Responses vary based on search session)
+“Yes, wealthy individuals often have access to better, more abundant water.  They typically use significantly more water (12-50 times more) for luxury amenities like pools and large gardens, consume higher quality bottled water, and can afford advanced home filtration systems.  Furthermore, they are better insulated from shortages, sometimes using private boreholes to access groundwater during droughts.”  (see the full response in the video)
+The AI Overview described what wealthy individuals can purchase. More water by volume. Private wells. Filtration systems. Water rights as a commodity. All of that is real and documented.
+In the previous use case, “Ten Steps for using Generative AI to create a business logo”, we walked through zero and chain prompting in an LLM to “discover” an interactive and collaborative workflow for taking deep dives into the capabilities of these tools and taking ownership of their outputs.
+Defining Good and Bad Water
+Before we look at the data, we need to define the terms — because “bad water” has two different origins.
+
+Water source refers to what is in the water: contaminants, chemical levels, biological agents. The key measures are whether a system exceeds EPA Maximum Contaminant Levels (MCLs) for substances like lead, arsenic, PFAS, nitrates, and disinfection byproducts.
+Water infrastructure refers to the delivery system: the age and material of pipes, the condition of treatment plants, the funding levels for maintenance and upgrades, and the frequency of failures.
+Every city in the following dataset — every single one, including Flint, Jackson, and Newark — passed the EPA's most recent federal water compliance check.
+That is not a typo.
+What??  I thought we were going to review water inequality data based on failures?  We are.  But before we look at that data, there's some clarifications we need to make.
+
+Legal Doesn’t Mean Safe: We’re Using Outdated Measurement Standards
+
+• Federal MCL standards: Not meaningfully updated in over 20 years (the ones our cities passed)
+• EWG health guidelines: Based on current peer-reviewed science — substantially stricter
+• The gap: A system can be legally compliant and still contain cancer-causing contaminants
+
+The Data: Fifteen Communities, Four Regions
+The following data covers fifteen U.S. cities — three from each region — with documented water quality or infrastructure failures, plus three cities where water failures exist. Cities were selected to illustrate that water inequality is not a regional problem. Every quadrant of the United States has communities carrying a documented water burden.
+Midwest — Primary root cause: Infrastructure failure
+• Flint, MI: Lead and Legionella. Median income $37,646. Poverty 34.1%. 56.1% Black.
+• Milwaukee, WI: Lead, PFAS, chromium-6. Median income $54,234. Poverty 22.8%. 38.5% Black, 20.9% Hispanic.
+• St. Louis, MO: Arsenic, 1,4-dioxane, lead. Median income $56,160. Poverty 20.6%. 45.5% White, 42.3% Black.
+South — Root cause: Both source and infrastructure, plus climate-driven saltwater intrusion in New Orleans
+• Jackson, MS: TTHMs, halo acetic acids. Median income $42,071. Poverty 27.9%. 82.0% Black.
+• Houston, TX: Arsenic, heavy metals. Median income $64,813. Poverty 19.9%. 44.2% Hispanic, 22.7% Black.
+• New Orleans, LA: Lead, PFAS, saltwater intrusion. Median income $56,361. Poverty 22.6%. 54.6% Black.
+West — Primary root cause: Source contamination — agricultural, industrial, geological
+• Fresno, CA: PFAS, arsenic, uranium. Median income $70,991. Poverty 20.1%. 50.9% Hispanic.
+• Phoenix, AZ: Chromium-6, arsenic, nitrates. Median income $81,332. Poverty 13.7%. 47.9% White, 42.0% Hispanic.
+• Las Vegas, NV: Bromodichloromethane, lead. Median income $73,877. Poverty 14.0%. 45.1% White, 34.7% Hispanic.
+Northeast — Primary root cause: Infrastructure failure — aging industrial-era lead service lines
+• Newark, NJ: Lead, halo acetic acids. Median income $52,060. Poverty 23.4%. 45.7% Black, 37.6% Hispanic.
+• Pittsburgh, PA: Bromodichloromethane, PFAS, lead. Median income $65,472. Poverty 20.1%. 62.7% White, 22.3% Black.
+• Philadelphia, PA: Halo acetic acids, PFAS, lead. Median income $61,953. Poverty 21.4%. 39.4% Black, 35.1% White.
+Cities with no documented water failures — Source clean, system intact
+• Minneapolis, MN: 0 EPA violations. 4 contaminants above health guidelines. Poverty 16%. 60% White.
+• Portland, OR: 0 EPA violations. 4 contaminants above health guidelines. Poverty 12.7%. 68% White.
+• Seattle, WA: 0 EPA violations. 4 contaminants above health guidelines. Poverty 9.9%. 60% White.
+
+Legal compliance ≠ scientific safety — even here.
+Water failures exist in every region. The Midwest and Northeast fight aging infrastructure. The West fights source contamination. The South fights both simultaneously. And even the three cities with no documented failures still have contaminants above health guidelines. 
+
+Do Rich People Get Better Water?
+
+
+That’s where we started. The answer is yes. And no. And it depends on the prompt you used — and that’s how we’ll explain the data on water inequality: what it shows and what it doesn’t.
+Water Inequality by Race, Ethnicity and Social Vulnerability Factors: the breakdown
+
+But source and infrastructure aren’t the full story of water inequality. Our fifteen communities show us something else — race, ethnicity, and vulnerability factors like disability status, vehicle access, housing burdens, and others increase the risks and impacts of water inequality.
+• Black Americans — 13% of the U.S. population. ~50% of the water failure cities overall. Majority population in 7 of the 12 failure cities in this dataset. (Source: U.S. Census Bureau 2023; EWG Tap Water Database; EPA ECHO)
+• Hispanic/Latino Americans — 20% of the U.S. population. ~50% of the water failure cities in the West. Disproportionately exposed to agricultural runoff, PFAS, and arsenic in source water.
+• American Indian/Alaska Native — 1.3% of the U.S. population. 19 times more likely to lack indoor plumbing infrastructure than white non-Hispanic households. This reflects decades of underfunded federal water obligations to tribal nations. (Source: DigDeep/US Water Alliance 2019)
+• Vulnerability factors: Disability status, vehicle access, and housing burdens compound the risk. Each factor independently reduces adaptation capacity when water fails.
+• Minneapolis, Portland, Seattle: >60% white, median incomes above national average, 0 EPA violations. Still: 4 contaminants above health guidelines each. The compliance gap exists everywhere. The degree of risk differs.
+Disparity Is the Ability to Adapt When Water Source and Infrastructure Fail
+Wealthy communities and populations have more options when water fails — filtration systems, equipment maintenance and upgrades, bottled water, relocation, private wells and water rights. 
+In a deeper dive:
+We found aging infrastructure, source contamination, vulnerable populations. The gaps accumulate where resources are limited.
+We found the data that shows:
+• Flint: >50% of residents still buy bottled water even after the city declared its water safe.
+• Jackson: 750 boil water notices have been issued since 2016.
+• Fresno: 920,000 residents face increased risk of illness from unsafe drinking water.
+• Newark: lead traces found in 75% of homes tested after pipe replacement was declared complete.
+
+What AI Got Right, What It Missed, and Why It Matters
+The AI Overview was accurate about one thing: wealthy individuals have more options when water fails. Filtration systems. Bottled water. Relocation. Private wells and water rights.
+But options to mitigate or relocate are not the same as clean water. And not everyone has the option to mitigate or relocate.
+AI answered the question it was asked. That’s not a failure. That’s how zero-shot prompting works. The failure is in not knowing what question to ask next.
+But without being asked, AI did not surface that race, ethnicity and vulnerability factors are stronger predictors than income for water quality failures, that federal compliance reflects 20-year-old standards, that the West has a severe crisis invisible in national headlines, and that bad water is two different problems.
+The Skill: Knowing What the Second Question Is
+Zero-shot prompting is what most people do without realizing it. One question, one answer, done. Chain prompting is the practice of using each answer to generate the next, better question:
+• “Do rich communities get better water?” Sometimes — but race, ethnicity and vulnerability factors are stronger predictors than income.
+• “Is wealth the best predictor at the community level?” No — race, ethnicity, age, gender, disability status, housing burden costs are more accurate predictors of water failures, across every region of the United States
+• “What does ‘safe’ mean in the context of EPA compliance?” Legal compliance versus current health science — a 20-year gap.
+• "Does this vary by region?" Yes — 4 distinct patterns: source clean/failing, source threatened/intact, both, neither
+• “How do I verify this for my own community?” EWG Tap Water Database, EPA ECHO, Census QuickFacts.
+
+What Cities and People Can Do
+People can look up their own water statistics. Every person can check their water quality by zip code at the EWG Tap Water Database: ewg.org/tapwater. 
+People can look up their utility’s compliance record. Water violations are public records. The EPA ECHO database shows violation history for every public water system in the country: echo.epa.gov
+Cities can apply for grants for PFAS contamination in small and disadvantaged communities: EPA grants are available through the Emerging Contaminants in Small or Disadvantaged Communities program. Nearly $1 billion in funding was announced in May 2026 specifically targeting communities on the frontlines of PFAS contamination. 
+Cities can apply for loans for large-scale infrastructure investment: WIFIA provides low-interest financing for large water infrastructure projects, working alongside State Revolving Funds. 
+The Close
+Visual wealth exposure pressures us all to make conclusions based on inflammatory and inaccurate information — it’s what sells. So, when I searched whether rich people get better water, I assumed the answer was yes. And at first, AI confirmed it.
+I don’t go looking for these findings. I take some of the questions of our time and I combine that with how Large Language Models can be used responsibly — and not so responsibly. What these data-driven use cases are designed to do is walk through the question the way a problem actually needs to be solved. Not with the first answer. Not with the loudest narrative. With the data, disaggregated, verified, and followed wherever it leads. Because you can’t solve a problem you haven’t correctly identified.
+The Social Message: Data doesn’t drink the water. People do. People turn on the tap and expect what every human being deserves — water that is healthy, non-toxic, and not determined by zip code.
+The Series Message: Solutions for Trustworthy, Responsible, and Ethical AI.
+A common thread from UC1 and UC2 – in interacting with an LLM, unless you ask, they might not tell you. And unless you know, and acknowledge, the potential challenges of zero shot prompting,  you might not know to ask and you might not be transparent about your content and its results.
+
+Thank You.
+A special thank you to everyone who made it this far. You deserve a standing ovation! If you found this use case valuable, please share it with your network.
+
+
+Business, Responsible, and Ethical Questions to Consider.
+I don’t just use AI tools. I document them, disclose them, and explain what they did and didn’t do in every use case. That’s not a legal requirement. It’s a professional and ethical one.
+The question worth asking yourself:
+Are you disclosing your AI use — fully? Every time?
+Not just “AI was used in this work.” But which tool. For what purpose. In what capacity. What the human did that the AI didn’t.
+The data in this use case was found in public databases. The analysis was guided by a human who knew what questions to ask. The writing is the author’s. The framework — four pillars, HITL throughout, full disclosure — is a deliberate choice, not a compliance checkbox.
+If you’re using AI in your work — and most of us are — the ethical question isn’t whether to disclose. It’s whether your disclosure is honest enough to be useful.
+Full Disclosures
+Ethical AI Disclosure
+As an AI Ethicist, I believe transparency in the use of AI tools is a professional responsibility. All content in this article was written and created by me. Artificial Intelligence tools supported this work in specific, limited capacities as disclosed below, but were not used to compose, create, or co-author any portion of this article.
+
+Like many content creators (I hope), it’s challenging to identify the collaborative results of a complex interaction with an LLM at a very high level.  We’ve (the LLM and I) have come to a conclusion that they are a “jack of all trades”, where they function as a data aggregator, dashboard producer, research collaborator, etc. But they can also be “master of none”.  I regularly and routinely have to do extensive corrections, they insert ideas not discussed, they DEFINITELY have opinions that are challenging to get them to remove.  It’s a work in progress.  We’ve agreed that Jack of all Trades + Human in the Loop = Mastery.
+• Google Search AI Overview / Google/Gemini — Zero-shot query in a Chrome browser. The hook question that opens this article. Responses vary based on search session.
+• Claude / Anthropic — AI used in a supporting capacity across research, sourcing, organization, and structural support. All concepts, arguments, voices, and decisions are the author’s own.
+• ChatGPT / OpenAI — images for video and article presentations. 
+• Canva – images for video and article presentations.
+• HeyGen — Voice-only video narration. No avatar. Auto-enhance off. American English female voice.
+Privacy by Design Disclosure
+Voice-only narration via HeyGen was deliberately chosen to protect the creator’s personal identity in an era of growing synthetic media and deepfake risks. No avatar. No personal data, voice clones, or identifying images used.
+Accessibility Disclosure
+Closed captions on video. Full text available via this LinkedIn article and GitHub plain text. Alt text on all article images. The article and plain text versions carry the accessibility load.
+Data Conservation Disclosure
+Content optimized to minimize data consumption. By minimizing consumption, we minimize energy usage. Plain text version available on GitHub.
+Data Sources 
+
+Environmental Working Group. (n.d.). EWG's Tap Water Database. ewg.org/tapwater
+U.S. Environmental Protection Agency. (n.d.). Enforcement and Compliance History Online (ECHO). echo.epa.gov
+U.S. Environmental Protection Agency. (n.d.). Drinking water regulations and contaminants. epa.gov/sdwa/drinking-water-regulations-and-contaminants
+U.S. Environmental Protection Agency. (n.d.). Water infrastructure. https://www.epa.gov/water-infrastructure
+Yan, X., Fu, Y., Yang, F., & Han, Y. (2025). They shouldn't be richer than me: How visual wealth exposure on social media increases relative deprivation. Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 19(2), Article 4. https://doi.org/10.5817/CP2025-2-4
+Scanlon, B. R., Reedy, R. C., Fakhreddine, S., Yang, Q., & Pierce, G. (2023). Drinking water quality and social vulnerability linkages at the system level in the United States. Environmental Research Letters, 18(9), 094039. https://doi.org/10.1088/1748-9326/ace2d9
+U.S. Census Bureau. (2024). QuickFacts. https://www.census.gov/quickfacts. City-level demographic and income data drawn from U.S. Census Bureau QuickFacts (2024) for all fifteen communities.
+Natural Resources Defense Council. (2024). Fighting for safe drinking water in Newark. nrdc.org/resources/fighting-safe-drinking-water-newark
+Begert, B. (2026, March 12). California water board will soon release a new rule to limit water pollution from dairies in the state. Inside Climate News. https://insideclimatenews.org/news/12032026/california-water-board-dairy-waste-pollution-rule/
+TapWaterData.com. (2026). Utility profiles: Minneapolis, Portland, and Seattle. tapwaterdata.com
+U.S. Environmental Protection Agency. (n.d.). National primary drinking water regulations. https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations
+U.S. Environmental Protection Agency. (2026, May 18). EPA advances comprehensive PFAS strategy. https://www.epa.gov/newsreleases/epa-advances-comprehensive-pfas-strategy-legally-defensible-practical-scientifically
+U.S. Environmental Protection Agency. (n.d.). Water Infrastructure Finance and Innovation Act (WIFIA). https://www.epa.gov/wifia
+Roller, Z., Gasteyer, S., Nelson, N., Lai, W., & Shingne, M. C. (2019). Closing the water access gap in the United States: A national action plan. DigDeep & US Water Alliance. https://uswateralliance.org/wp-content/uploads/2023/09/Closing-the-Water-Access-Gap-in-the-United-States_DIGITAL.pdf
+
+Disclaimer
+Data presented reflects publicly available research and government databases as of 2024–2026. Water quality conditions change. Readers are encouraged to verify current conditions using the EWG Tap Water Database and EPA ECHO for their specific utility. This article does not constitute public health or legal advice.
+
+And that’s a wrap on Ethical AI Use Case 2. I hope this work inspires you to take a deep dive into the ideas of our time and continue this research. The full video is worth the watch. Please submit your feedback via this article. Your feedback makes the next use case better.
+
+Substack: innovationkj.substack.com
+© 2026 Karen Jensen. All Rights Reserved. | Part of Track 1 — KarenJensen.io
+
+
